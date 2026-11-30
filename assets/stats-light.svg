@@ -19,13 +19,13 @@
   <!-- 3 Streak / Contribution KPIs -->
   <rect x="28" y="62" width="196" height="74" rx="8" fill="#f4f5ff" stroke="#e4e4e7"/>
   <text x="126" y="84" text-anchor="middle" class="kpi-label">Total Contributions</text>
-  <text x="126" y="114" text-anchor="middle" class="kpi-num" style="fill: #5c64c4">957</text>
+  <text x="126" y="114" text-anchor="middle" class="kpi-num" style="fill: #5c64c4">984</text>
   <text x="126" y="129" text-anchor="middle" class="kpi-sub">All-time</text>
 
   <rect x="242" y="62" width="196" height="74" rx="8" fill="#f1f7ff" stroke="#e4e4e7"/>
   <text x="340" y="84" text-anchor="middle" class="kpi-label">Current Streak</text>
-  <text x="340" y="114" text-anchor="middle" class="kpi-num" style="fill: #4b7bb5">1d</text>
-  <text x="340" y="129" text-anchor="middle" class="kpi-sub">Nov 29, 2026</text>
+  <text x="340" y="114" text-anchor="middle" class="kpi-num" style="fill: #4b7bb5">2d</text>
+  <text x="340" y="129" text-anchor="middle" class="kpi-sub">Nov 29 - Nov 30, 2026</text>
 
   <rect x="456" y="62" width="196" height="74" rx="8" fill="#f5f3ff" stroke="#e4e4e7"/>
   <text x="554" y="84" text-anchor="middle" class="kpi-label">Longest Streak</text>
@@ -34,5 +34,5 @@
 
   <!-- Secondary Metrics -->
   <line x1="28" y1="148" x2="652" y2="148" stroke="#e4e4e7" stroke-width="1"/>
-  <text x="32" y="166" class="muted">Commits</text><text x="204" y="166" text-anchor="end" class="metric-val">821</text><text x="232" y="166" class="muted">Pull Requests</text><text x="404" y="166" text-anchor="end" class="metric-val">90</text><text x="432" y="166" class="muted">Issues</text><text x="604" y="166" text-anchor="end" class="metric-val">1</text><text x="32" y="200" class="muted">Stars</text><text x="204" y="200" text-anchor="end" class="metric-val">66</text><text x="232" y="200" class="muted">Repositories</text><text x="404" y="200" text-anchor="end" class="metric-val">45</text><text x="432" y="200" class="muted">Followers</text><text x="604" y="200" text-anchor="end" class="metric-val">18</text>
+  <text x="32" y="166" class="muted">Commits</text><text x="204" y="166" text-anchor="end" class="metric-val">842</text><text x="232" y="166" class="muted">Pull Requests</text><text x="404" y="166" text-anchor="end" class="metric-val">96</text><text x="432" y="166" class="muted">Issues</text><text x="604" y="166" text-anchor="end" class="metric-val">1</text><text x="32" y="200" class="muted">Stars</text><text x="204" y="200" text-anchor="end" class="metric-val">66</text><text x="232" y="200" class="muted">Repositories</text><text x="404" y="200" text-anchor="end" class="metric-val">45</text><text x="432" y="200" class="muted">Followers</text><text x="604" y="200" text-anchor="end" class="metric-val">18</text>
 </svg>
